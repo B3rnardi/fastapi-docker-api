@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+
+  projeto1-api:
+    build: .
+
+    container_name: projeto1_container
+
+    ports: 
+      - "8000:8000"
+
+    restart: unless-stopped
